@@ -1,63 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://moremiweb.com/home</loc>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/home"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/en/home"/>
+    <loc>https://moremiweb.com/moremi/home</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/moremi/home"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/moremi/en/home"/>
   </url>
   <url>
-    <loc>https://moremiweb.com/en/home</loc>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/home"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/en/home"/>
+    <loc>https://moremiweb.com/moremi/en/home</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/moremi/home"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/moremi/en/home"/>
   </url>
   <url>
-    <loc>https://moremiweb.com/servicos</loc>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/servicos"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/en/services"/>
+    <loc>https://moremiweb.com/moremi/servicos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/moremi/servicos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/moremi/en/services"/>
   </url>
   <url>
-    <loc>https://moremiweb.com/en/services</loc>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/servicos"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/en/services"/>
+    <loc>https://moremiweb.com/moremi/en/services</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/moremi/servicos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/moremi/en/services"/>
   </url>
   <url>
-    <loc>https://moremiweb.com/reuniao-gratis</loc>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/reuniao-gratis"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/en/free-consultation"/>
+    <loc>https://moremiweb.com/moremi/reuniao-gratis</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/moremi/reuniao-gratis"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/moremi/en/free-consultation"/>
   </url>
   <url>
-    <loc>https://moremiweb.com/en/free-consultation</loc>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/reuniao-gratis"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/en/free-consultation"/>
+    <loc>https://moremiweb.com/moremi/en/free-consultation</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/moremi/reuniao-gratis"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/moremi/en/free-consultation"/>
   </url>
   <url>
-    <loc>https://moremiweb.com/contactos</loc>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/contactos"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/en/contact"/>
+    <loc>https://moremiweb.com/moremi/contactos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/moremi/contactos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/moremi/en/contact"/>
   </url>
   <url>
-    <loc>https://moremiweb.com/en/contact</loc>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/contactos"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/en/contact"/>
+    <loc>https://moremiweb.com/moremi/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/moremi/contactos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/moremi/en/contact"/>
   </url>
   <url>
-    <loc>https://moremiweb.com/privacidade</loc>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/privacidade"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/en/privacy"/>
+    <loc>https://moremiweb.com/moremi/privacidade</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/moremi/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/moremi/en/privacy"/>
   </url>
   <url>
-    <loc>https://moremiweb.com/en/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/privacidade"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/en/privacy"/>
+    <loc>https://moremiweb.com/moremi/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/moremi/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/moremi/en/privacy"/>
   </url>
   <url>
-    <loc>https://moremiweb.com/informacao-legal</loc>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/informacao-legal"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/en/legal-information"/>
+    <loc>https://moremiweb.com/moremi/informacao-legal</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/moremi/informacao-legal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/moremi/en/legal-information"/>
   </url>
   <url>
-    <loc>https://moremiweb.com/en/legal-information</loc>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/informacao-legal"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/en/legal-information"/>
+    <loc>https://moremiweb.com/moremi/en/legal-information</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://moremiweb.com/moremi/informacao-legal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moremiweb.com/moremi/en/legal-information"/>
   </url>
 </urlset>
