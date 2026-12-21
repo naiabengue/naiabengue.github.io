@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /demos/
+Disallow: /en/demos/
+
+Sitemap: https://moremiweb.com/sitemap.xml
