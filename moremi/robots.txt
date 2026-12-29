@@ -2,5 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /demos/
 Disallow: /en/demos/
+Disallow: /moremi/demos/
+Disallow: /moremi/en/demos/
 
-Sitemap: https://moremiweb.com/sitemap.xml
+Sitemap: https://naiabengue.com/moremi/sitemap.xml
